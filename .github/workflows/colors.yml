@@ -1,0 +1,28 @@
+name: Site colors
+
+# Fails if a site image or file still holds the old green (#2E7A57 / #2F7A55), or if
+# assets/site.css theme colors drift from BibleDecoder src/ui/theme.ts (copied into
+# tests/expected-colors.json). Issue #6, HQ D-181.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  colors:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Pillow (CI only, not part of the site)
+        run: python -m pip install --disable-pip-version-check "pillow==11.3.0"
+      - name: Check colors
+        run: python tests/check_colors.py

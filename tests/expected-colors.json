@@ -1,0 +1,27 @@
+{
+  "_comment": "Copy of BibleDecoder src/ui/theme.ts colors (at bibledecoder commit a10637b). If you change a color here, change theme.ts too, and the other way round. Keys are site.css custom properties; 'theme' names the theme.ts key.",
+  "source": "bibleboredgames/bibledecoder src/ui/theme.ts @ a10637b6f267d414ee9a2bec43f3f3dc1ed949c9",
+  "theme": {
+    "--paper":         { "theme": "background",   "value": "#F7F3EC" },
+    "--surface":       { "theme": "surface",      "value": "#FFFDF9" },
+    "--surface-muted": { "theme": "surfaceMuted", "value": "#EFE8DC" },
+    "--ink":           { "theme": "ink",          "value": "#1F2430" },
+    "--ink-muted":     { "theme": "inkMuted",     "value": "#5E6472" },
+    "--ink-faint":     { "theme": "inkFaint",     "value": "#868B97" },
+    "--gold":          { "theme": "accent",       "value": "#B8862B" },
+    "--gold-ink":      { "theme": "accentInk",    "value": "#6E4E12" },
+    "--mark-ink":      { "theme": "markInk",      "value": "#87600F" },
+    "--success":       { "theme": "success",      "value": "#48764A" },
+    "--success-soft":  { "theme": "successSoft",  "value": "#DAECDA" },
+    "--fire":          { "theme": "fire",         "value": "#AE4718" },
+    "--ice":           { "theme": "ice",          "value": "#DDEAF3" },
+    "--ice-edge":      { "theme": "iceEdge",      "value": "#B9D0E2" },
+    "--ice-ink":       { "theme": "iceInk",       "value": "#3F6380" }
+  },
+  "banned": {
+    "_comment": "Old greens that must not appear anywhere on the site (HQ D-181).",
+    "colors": ["#2E7A57", "#2F7A55"],
+    "image_tolerance": 8,
+    "image_max_pixels": 100
+  }
+}
